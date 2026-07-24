@@ -1,0 +1,38 @@
+Cartoon README
+
+Overview:
+    My Cartoon project is a little game called "Hemmingway's Fight For Survival," starring lead
+    actor, Pumpkin Hemmingway (his true beautiful real life figure displayed in the start screen),
+    who has to survive the attacks of the other jealous enemy pumpkins. To play the game, the user
+    has to press the correct keys for each particular colored and shaped enemy to make them
+    disappear. If the player gets three strikes (miss three enemies) they lose but if the
+    player gets 500 points they win.
+
+    This project has five total classes -- IntroWindow, PaneOrganizer, Cartoon, Hemmingway, Enemy --
+    and one interface Animatable. Two of the classes, Hemmingway and Enemy, implement this
+    Animatable interface. My top level logic class is Cartoon which deals with the timelines and
+    adding nodes to the various panes. IntroWindow creates all the nodes and sets up everything for
+    the start game screen. PaneOrganizer creates the panes that are passed through Cartoon to then
+    add created nodes to said panes. New instances of Hemmingway and Enemy are created in Cartoon
+    to also be added to the panes.
+
+Design Choices:
+    I decided to make an Animatable interface to implement methods to both Hemmingway and Enemy for
+    the sake of organization and making my methods more streamlined. I also created an IntroWindow
+    class to help organize a new scene for just the start game screen, directions, and story. I
+    thought this would make things more organized to separate the methods and nodes of the start
+    screen from the actual game mechanics.
+
+SRC:
+    To improve the accessibility of my code, I used a distinct color palette that creates a clear
+    color contrast (bright orange pumpkins against a purple background) and my fonts met the WCAG
+    standards for small text of the two labels (Time Elapsed and Score). I also did not rely on
+    communicating with color alone which is the reason for the different colors AND shapes to make
+    it colorblind friendly/accessible.
+
+Known Bugs:
+    None
+
+Hours Spent: This project took me approximately 35 hours to complete.
+
+Design Check In Code: 5av44f
